@@ -1,0 +1,21 @@
+Admin Name : Monsur
+Admin Code : 23
+
+Section : Other
+New Item and Price  
+
+Name: Hexisol          Price: 60
+Name: Savlon          Price: 80
+Name: Whisper ultra          Price: 9
+Name: Stayfree          Price: 180
+Name: Kotex          Price: 200
+Name: Microgynon          Price: 100
+Name: Ovral-L          Price: 150
+Name: Yasmin          Price: 700
+Name: Vicks          Price: 90
+Name: Inhelaer          Price: 130
+Name: Moov          Price: 95
+Name: Eno          Price: 15
+Name: Civit          Price: 2
+Name: Haz mula           Price: 1
+Name: Condom          Price: 121

@@ -1,0 +1,18 @@
+Admin Name : Monsur
+Admin Code : 23
+
+Section : Cream and Oilment
+New Item and Price  
+
+Name: Daktarin  Price: 100
+Name: Lamisil  Price: 150
+Name: Clotrimazole  Price: 12
+Name: Hydrocortisone  Price: 130
+Name: Flusidic Acid  Price: 120
+Name: Elocon  Price: 200
+Name: Neosporin  Price: 250
+Name: Polymyxin B  Price: 180
+Name: Eczin  Price: 300
+Name: Dermovate  Price: 300
+Name: Lucasol  Price: 120
+Name: cream  Price: 21

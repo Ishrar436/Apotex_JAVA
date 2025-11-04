@@ -1,0 +1,48 @@
+Admin Name : Siam
+Admin Code : 232
+
+Section : Medicine
+New Itemand Price  
+
+Name: blaa  Price: 2
+Name: Napa  Price: 2
+Name: Ace Plus  Price: 5
+Name: Napa Extra  Price: 5
+Name: Tynol  Price: 20
+Name: Mortin  Price: 25
+Name: Advil  Price: 10
+Name: kiiii  Price: 12
+
+Section : Syrup and Drop
+New Itemand Price  
+
+Name: blaa  Price: 2
+Name: Napa  Price: 2
+Name: Ace Plus  Price: 5
+Name: Napa Extra  Price: 5
+Name: Tynol  Price: 20
+Name: Mortin  Price: 25
+Name: Advil  Price: 10
+
+Section : Cream and Oilment
+New Itemand Price  
+
+Name: blaa  Price: 2
+Name: Napa  Price: 2
+Name: Ace Plus  Price: 5
+Name: Napa Extra  Price: 5
+Name: Tynol  Price: 20
+Name: Mortin  Price: 25
+Name: Advil  Price: 10
+Name: tr nani  Price: 123
+
+Section : Other
+New Itemand Price  
+
+Name: blaa  Price: 2
+Name: Napa  Price: 2
+Name: Ace Plus  Price: 5
+Name: Napa Extra  Price: 5
+Name: Tynol  Price: 20
+Name: Mortin  Price: 25
+Name: Advil  Price: 10

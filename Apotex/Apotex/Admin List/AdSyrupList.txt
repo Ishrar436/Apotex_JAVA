@@ -1,0 +1,21 @@
+Admin Name : Monsur
+Admin Code : 23
+
+Section : Syrup and Drop
+New Item and Price  
+
+Name: Ibuprofen          Price: 50
+Name: Cetrizine          Price: 60
+Name: Loratadine          Price: 3
+Name: Zinc          Price: 60
+Name: Multivitamin          Price: 70
+Name: Amoxicillin          Price: 100
+Name: Cefixime          Price: 80
+Name: Ofloxacin          Price: 120
+Name: Chloramphenicol          Price: 50
+Name: Mucosol          Price: 30
+Name: Adovas          Price: 40
+Name: Ofcof          Price: 60
+Name: Cough          Price: 80
+Name: Entacid          Price: 180
+Name: syrup          Price: 213

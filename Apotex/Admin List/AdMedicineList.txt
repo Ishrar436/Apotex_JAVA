@@ -1,0 +1,26 @@
+Admin Name : Monsur
+Admin Code : 23
+
+Section : Medicine
+New Item and Price  
+
+Name: Brufen          Price: 15
+Name: Aspirin          Price: 5
+Name: Cetrizine          Price: 10
+Name: Loratadine          Price: 54
+Name: Vitamin D3          Price: 20
+Name: Metformin          Price: 5
+Name: Glimpiride          Price: 5
+Name: Amlodipine          Price: 5
+Name: Losartan          Price: 5
+Name: Atorvastatin          Price: 10
+Name: Omeprazole          Price: 5
+Name: Ranitidine          Price: 5
+Name: Azithromycin          Price: 40
+Name: Amoxicillin          Price: 10
+Name: Cefixime          Price: 10
+Name: Ciprofloxacin          Price: 15
+Name: Levofloxacin          Price: 30
+Name: Montelukast          Price: 15
+Name: Salbutamol          Price: 10
+Name: osud          Price: 13
